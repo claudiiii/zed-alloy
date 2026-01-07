@@ -1,0 +1,11 @@
+id = "alloy"
+name = "Alloy"
+version = "0.0.1"
+schema_version = 1
+authors = ["Claudi <claudi+git@grimm.link>"]
+description = "Grafana Alloy config sytax highlighting for Zed."
+repository = "https://github.com/claudiiii/zed-alloy"
+
+[grammars.alloy]
+repository = "https://github.com/mattsre/tree-sitter-alloy"
+rev = "58d462b1cdb077682b130caa324f3822aeb00b8e"
